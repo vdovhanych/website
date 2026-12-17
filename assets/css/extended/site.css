@@ -1,0 +1,65 @@
+#projects {
+    scroll-margin-top: var(--gap);
+}
+
+.missing-page {
+    text-align: center;
+    padding-block: 10vh;
+}
+
+.missing-page img {
+    margin: 0 auto 2rem;
+}
+
+.missing-page p {
+    margin-top: 1rem;
+}
+
+.missing-page a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+#menu a:focus-visible, #theme-toggle:focus-visible, #searchResults a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+}
+
+#searchResults li {
+    padding: 0;
+}
+
+#searchResults a {
+    position: static;
+    display: block;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius);
+}
+
+#searchResults a:hover {
+    text-decoration: underline;
+}
+
+#searchbox [role="status"]:not(:empty) {
+    margin-top: 1rem;
+}
+
+.footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1.25rem;
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    color: var(--primary);
+}
+
+@media (max-width: 380px) {
+    #menu a {
+        font-size: 0.875rem;
+    }
+
+    #menu li + li {
+        margin-inline-start: 0.65rem;
+    }
+}

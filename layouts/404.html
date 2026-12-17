@@ -1,0 +1,10 @@
+{{- define "main" }}
+<article class="missing-page">
+    <img src="{{ "img/logo.png" | relURL }}" width="130" height="101" alt="">
+    <h1>404 · Page not found</h1>
+    <p>Even the owl couldn’t find this one.</p>
+    <p><a href="{{ site.Home.RelPermalink }}">Back home</a> ·
+        <a href="{{ relref . "/search" }}">Search the site</a> ·
+        <a href="{{ relref . "/posts" }}">Browse all posts</a></p>
+</article>
+{{- end }}

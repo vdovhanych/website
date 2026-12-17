@@ -9,6 +9,14 @@ Install [Hugo Extended 0.172.3](https://github.com/gohugoio/hugo/releases/tag/v0
 - Edit the homepage introduction, featured projects, and social links in `config.yml`.
 - The homepage uses `layouts/partials/home_info.html` and `assets/css/extended/home.css`.
 - The bio lives in `content/about/index.md` and articles live in `content/posts/`.
+- Hugo builds the search index from pages and featured projects. Set `searchHidden: true` in a page’s front matter to omit it from search.
+- Hugo renders 1200 × 630 sharing cards from the owl logo and post titles in `layouts/partials/share-card.html`.
+
+## Before committing photos
+
+Export photos with location data disabled. To check for GPS metadata locally, install [ExifTool](https://exiftool.org/) and run `./scripts/check-images.sh` from the repository root. It checks `content`, `static`, and `assets` and reports filenames without printing coordinates. You can also pass a directory such as `./scripts/check-images.sh public` after building.
+
+The check is optional and leaves files untouched. If it flags a photo, export a clean copy and verify its orientation before committing.
 
 ## Deployment
 
