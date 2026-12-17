@@ -1,5 +1,6 @@
 ---
-title: HomeBridge setup
+title: Setting up Homebridge
+summary: How I used Docker Compose to bring more devices into HomeKit.
 date: 2021-04-11 09:00:00
 tags:
     - network

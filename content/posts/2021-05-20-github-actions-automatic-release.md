@@ -1,5 +1,6 @@
 ---
-title: Automatic release drafting to Github Releases
+title: Drafting GitHub releases
+summary: Two approaches to release automation using GitHub Actions and the GitHub CLI in GitLab CI.
 date: 2021-05-20 09:00:00
 tags:
     - github
@@ -77,4 +78,3 @@ script:
 ```
 
 Tool needed inside dokcer file are [jq](https://stedolan.github.io/jq/) and [GIthubCLI](https://cli.github.com/)
-

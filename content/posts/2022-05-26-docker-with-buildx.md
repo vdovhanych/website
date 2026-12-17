@@ -1,5 +1,6 @@
 ---
-title: Docker image with buildx inside
+title: Building multi-architecture images with Docker Buildx
+summary: The Docker image I put together to run Buildx in GitLab CI.
 date: 2022-05-26 09:00:00
 tags:
     - github
@@ -24,4 +25,3 @@ Base docker image with docker and buildx installed in it. This image was created
 
 
 [GitHub Repo](https://github.com/vdovhanych/docker-and-buildx)
-

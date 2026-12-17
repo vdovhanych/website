@@ -1,30 +1,15 @@
-![GH Pages deploy](https://github.com/vdovhanych/website/actions/workflows/gh-pages.yml/badge.svg)
+# [dovh.io](https://dovh.io)
 
-## Github action - deploy to gh pages
-Using simple hugo extended script, defined in `gh-pages.yml`
-## Building locally
+Personal website built with [Hugo](https://gohugo.io/) and a local copy of [PaperMod](https://github.com/adityatelange/hugo-PaperMod).
 
-To work locally with this project, you'll have to follow the steps below:
+## Local development
 
-1. Fork, clone or download this project
-1. [Install][] Hugo
-1. Preview your project: `hugo server`
-1. Add content
+Install [Hugo Extended 0.172.3](https://github.com/gohugoio/hugo/releases/tag/v0.172.3) to match the deployment workflow. Run `hugo server` from the repository root and open [localhost:1313](http://localhost:1313/).
 
-Read more at Hugo's [documentation][].
+- Edit the homepage introduction, featured projects, and social links in `config.yml`.
+- The homepage uses `layouts/partials/home_info.html` and `assets/css/extended/home.css`.
+- The bio lives in `content/about/index.md` and articles live in `content/posts/`.
 
-### Preview your site
-[My site](https://dovh.cz)
+## Deployment
 
-If you clone or download this project to your local computer and run `hugo server`,
-your site can be accessed under `localhost:1313`.
-
-The theme used is adapted from https://github.com/monkeyWzr/hugo-theme-cactus.
-
-[ci]: https://about.gitlab.com/gitlab-ci/
-[hugo]: https://gohugo.io
-[install]: https://gohugo.io/overview/installing/
-[documentation]: https://gohugo.io/overview/introduction/
-[userpages]: http://doc.gitlab.com/ee/pages/README.html#user-or-group-pages
-[projpages]: http://doc.gitlab.com/ee/pages/README.html#project-pages
-[post]: https://about.gitlab.com/2016/04/07/gitlab-pages-setup/#custom-domains
+Run `hugo --minify` to build the site into `public/`. On pushes to `master`, the [GitHub Pages workflow](.github/workflows/gh-pages.yml) publishes the build to the `gh-pages` branch.

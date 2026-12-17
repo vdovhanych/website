@@ -1,21 +1,16 @@
 ---
 title: About me
 date: 2020-03-25 17:51:42
+lastmod: 2026-12-17
+hideMeta: true
+ShowPostNavLinks: false
+summary: "I’m Vitalij Dovhanyc, a DevOps engineer based in Prague, Czech Republic."
 ---
-##
-My name is Vitalij, I am overall IT enthusiast from the Czech Republic, currently working as DevOps engineer and helping with the creation of the best hardware crypto wallet.
 
-I am very passionate about technology, running, gaming, watching TV shows, and especially pretty much all IT-related stuff.
+I’m Vitalij Dovhanyc, a DevOps engineer based in Prague, Czech Republic. I work at [Trezor](https://github.com/trezor), where I help automate the builds, tests, and releases behind our hardware wallets and software.
 
-## GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=vdovhanych&theme=dracula&hide_border=false&include_all_commits=true&count_private=true) ![](https://github-readme-streak-stats.herokuapp.com/?user=vdovhanych&theme=dracula&hide_border=false)<br/>
+I like projects where I get to use what I build. Sometimes that’s [a Kubernetes cluster on Raspberry Pis](/posts/2022-10-04-pi-cluster/). Other times it’s something as ordinary as [sending an invoice](https://github.com/vdovhanych/essential-invoice) or [challenging a friend to trivia](https://github.com/vdovhanych/trivia-game).
 
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vdovhanych&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Away from the keyboard, I enjoy running, gaming, and catching up on TV shows.
 
----
-[![](https://visitcount.itsvg.in/api?id=vdovhanych&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
-
+You can find me on [GitHub](https://github.com/vdovhanych) or [drop me an email](mailto:vitalij@dovh.io).

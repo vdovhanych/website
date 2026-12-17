@@ -1,140 +1,128 @@
 ---
-title: "Terraform DNS Cloudflare"
+title: Managing Cloudflare DNS with Terraform
 date: 2023-04-24 09:00:00
+lastmod: 2026-12-17
+summary: How I manage two MX records for the same domain with Terraform and the Cloudflare v5 provider.
 tags:
     - terraform
     - dns
-    - cloudfare
+    - cloudflare
 categories:
-- automation
+    - automation
 keywords:
     - terraform
-    - cloudfare
+    - cloudflare
     - dns
-cover:
-    image: "posts/images/cf-dns-terraform.png" # image path/url
-    alt: "cf-records-module" # alt text
-    caption: "cf-records-module" # display caption under cover
-    relative: false # when using page bundles set this to true
-    hidden: false # only hide o n current single page
 ---
 
-# Terraform DNS Cloudflare
+I ran into a small problem when I moved DNS records into Terraform. I wanted two mail servers for `example.com`, each with a different priority. Both MX records have the same DNS name, so using that name as a map key only leaves room for one of them.
 
-Terraform automates Cloudflare DNS record creation and management, saving time and reducing errors for large domains.
+My first version added suffixes like `--0` and `--1` to the keys and stripped them off with `split`. It’s simpler to give each record a permanent key like `mail_primary` and keep the DNS name in its own field. That way, I can change the priority or the mail server without changing the address Terraform uses to track the record.
 
-A custom module is used to create records for the "example.com" domain. The zone ID is retrieved via the "cloudflare_zone" data source and passed to the module along with the records to create.
-Records are organized by type (A, CNAME, MX, and TXT) and created as separate resources with the appropriate parameters.
-Terraform also provides version control for DNS records and easy rollback capability. Overall, Terraform and Cloudflare together offer a powerful, scalable solution for managing DNS records as code.
+**Updated December 2026.** This example uses the Cloudflare v5 provider. If you already manage records with v4, [review Cloudflare’s migration instructions](https://developers.cloudflare.com/changelog/post/2026-04-24-tf-migrate-tool-released/) before changing your configuration. The resource type changed from `cloudflare_record` to `cloudflare_dns_record`, and `value` became `content`. Changing module keys also changes resource addresses, so check the plan for unexpected replacements.
 
-## Terraform Cloudflare DNS Records Module
+## A module for one zone
 
-The module is used to create DNS records for a given domain. The zone ID is passed to the module and used to create the records.
-`main.tf` file.
+Save this as `modules/cloudflare-records/main.tf`. The module takes a zone ID and a map of records. Terraform 1.3 or later supports the optional fields here. I leave the proxy off by default and turn it on explicitly for web traffic.
 
-```bash
-resource "cloudflare_record" "A" {
-  zone_id  = var.zone_id
-  for_each = var.records_A
-  type     = "A"
-  name     = split("--", each.key)[0]
-  value    = each.value[0]
-  proxied  = each.value[1]
-  ttl      = 1
+```hcl
+terraform {
+  required_version = ">= 1.3"
+  required_providers {
+    cloudflare = {
+      source  = "cloudflare/cloudflare"
+      version = "~> 5.0"
+    }
+  }
 }
 
-resource "cloudflare_record" "CNAME" {
-  zone_id  = var.zone_id
-  for_each = var.records_CNAME
-  type     = "CNAME"
-  name     = split("--", each.key)[0]
-  value    = each.value[0]
-  proxied  = each.value[1]
-  ttl      = 1
-}
-
-resource "cloudflare_record" "TXT" {
-  zone_id  = var.zone_id
-  for_each = var.records_TXT
-  type     = "TXT"
-  name     = split("--", each.key)[0]
-  value    = each.value[0]
-  ttl      = 1
-  proxied  = false
-}
-
-resource "cloudflare_record" "MX" {
-  zone_id  = var.zone_id
-  for_each = var.records_MX
-  type     = "MX"
-  name     = split("--", each.key)[0]
-  value    = each.value[0]
-  priority = each.value[1]
-  ttl      = 1
-  proxied  = false
-}
-```
-The reason why we use split is because we want to be able to create multiple records with the same name but different types. For example, we want to create an MX record for `example.com` and second MX record for `example.com`. If we didn't use split, the second record would overwrite the first one. We then add this unique identifier to the end of the name in the cloudflare_records_example_com module.
-
-You also need to create a `variables.tf` file to define the variables used in the module.
-
-```bash
 variable "zone_id" {
-  description = "The zone ID of the domain"
-  type        = string
+  type = string
 }
 
-variable "records_A" {
-  description = "A records to create"
-  type        = map(list(string))
-  default     = {}
+variable "records" {
+  type = map(object({
+    name     = string
+    type     = string
+    content  = string
+    proxied  = optional(bool, false)
+    priority = optional(number)
+  }))
 }
 
-variable "records_CNAME" {
-  description = "CNAME records to create"
-  type        = map(list(string))
-  default     = {}
-}
+resource "cloudflare_dns_record" "this" {
+  for_each = var.records
 
-variable "records_TXT" {
-  description = "TXT records to create"
-  type        = map(list(string))
-  default     = {}
-}
-
-variable "records_MX" {
-  description = "MX records to create"
-  type        = map(list(string))
-  default     = {}
+  zone_id  = var.zone_id
+  name     = each.value.name
+  type     = each.value.type
+  content  = each.value.content
+  proxied  = each.value.proxied
+  priority = each.value.priority
+  ttl      = 1
 }
 ```
-The module is then called from the `cf-records.tf` file in your terraform configuration folder.
 
-```bash
-# First, we define the data source to retrieve the zone ID for the domain.
-data "cloudflare_zone" "example_com" {
-  name = "example.com"
+Cloudflare uses `ttl = 1` for automatic TTL. The optional `priority` is null for the A, CNAME, and TXT records, so Terraform leaves it unset.
+
+## Two mail servers, one domain
+
+In the root `main.tf`, I pass the zone ID directly and keep the records together. The two MX entries share a name, but Terraform tracks them separately as `this["mail_primary"]` and `this["mail_backup"]`. The lower number gives the primary mail server preference.
+
+```hcl
+terraform {
+  required_providers {
+    cloudflare = {
+      source  = "cloudflare/cloudflare"
+      version = "~> 5.0"
+    }
+  }
 }
 
-# Next, we create a custom module to manage our DNS records.
-module "cloudflare_records_example_com" {
-  source  = "../modules/cloudflare-records"
-  zone_id = data.cloudflare_zone.example_com.id
+variable "zone_id" {
+  type = string
+}
 
-  # Define our DNS records by type (A, CNAME, MX, TXT).
-  records_A = {
-    "example.com--0" = [null, true]
-  }
-  records_CNAME = {
-    "example.com" = ["example.com", true]
-    "www"         = ["example.com", true]
-  }
-  records_MX = {
-    "example.com--0" = ["mx1.example.com", 10],
-    "example.com--1" = ["mx2.example.com", 20],
-  }
-  records_TXT = {
-    "example.com--0" = ["example-text-record"],
+module "dns" {
+  source  = "./modules/cloudflare-records"
+  zone_id = var.zone_id
+
+  records = {
+    website = {
+      name    = "example.com"
+      type    = "A"
+      content = "192.0.2.10"
+      proxied = true
+    }
+    www = {
+      name    = "www.example.com"
+      type    = "CNAME"
+      content = "example.com"
+      proxied = true
+    }
+    mail_primary = {
+      name     = "example.com"
+      type     = "MX"
+      content  = "mx1.example.net"
+      priority = 10
+    }
+    mail_backup = {
+      name     = "example.com"
+      type     = "MX"
+      content  = "mx2.example.net"
+      priority = 20
+    }
+    verification = {
+      name    = "example.com"
+      type    = "TXT"
+      content = "\"example-verification-token\""
+    }
   }
 }
 ```
+
+## Check the plan
+
+Run `terraform init` and `terraform validate` from the root directory to check the configuration. To plan against a real zone, replace the example names, IP, and verification token. Set `TF_VAR_zone_id` to your zone ID and supply the provider token through `CLOUDFLARE_API_TOKEN`.
+
+If the records already exist in Cloudflare, [import them into Terraform](https://developers.cloudflare.com/terraform/advanced-topics/import-cloudflare-resources/) first. Run `terraform plan` and check that each planned change matches what you intend to do. For a new, empty zone, this example should propose five records, including both MX entries.

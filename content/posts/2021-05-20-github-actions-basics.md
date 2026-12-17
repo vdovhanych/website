@@ -1,5 +1,6 @@
 ---
 title: GitHub Actions
+summary: A quick introduction to workflows and the events that trigger them.
 date: 2021-05-20 09:00:00
 tags:
     - github
@@ -21,4 +22,3 @@ Before we get into the technical detail let's discussed why developers should ca
 
 Github Actions is fully integrated into Github and therefore doesn't require and external site. This means that it can be managed in the same place as all your other repository related features like pull requests and issues.
 Actions are completely free for every open-source repository and include 2000 free build minutes per month for all your private repositories which is comparable with most CI/CD free plans. If that is not enough for your needs you can pick another plan or go the self-hosted route.
-

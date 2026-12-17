@@ -1,0 +1,23 @@
+{{- with site.Params.homeInfoParams }}
+<header class="intro">
+    <h1>{{ .Title | markdownify }}</h1>
+    <p>{{ .Content | markdownify }}</p>
+    {{ partial "social_icons.html" (dict "align" .AlignSocialIconsTo) }}
+</header>
+
+{{- with .projects }}
+<section class="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Side projects</h2>
+    <div class="project-grid">
+        {{- range . }}
+        <a href="{{ .url }}">
+            <h3>{{ .name }} <span aria-hidden="true">↗</span></h3>
+            <p>{{ .description }}</p>
+        </a>
+        {{- end }}
+    </div>
+</section>
+{{- end }}
+
+<h2 class="writing-title">From the blog</h2>
+{{- end }}

@@ -18,9 +18,9 @@ minify:
 params:
   env: production # to enable google analytics, opengraph, twitter-cards and schema.
   title: DOVH
-  description: "DOVH - personal website"
-  keywords: [Blog, Portfolio, dovh, automation]
-  author: Me
+  description: "Vitalij Dovhanyc, a DevOps engineer in Prague. Side projects and notes on automation, infrastructure, and my homelab."
+  keywords: [Vitalij Dovhanyc, DevOps, dovh, automation, homelab]
+  author: Vitalij Dovhanyc
   images: [/img/logo.png]
   DateFormat: "January 2, 2006"
   defaultTheme: auto # dark, light
@@ -31,7 +31,7 @@ params:
   ShowPostNavLinks: true
   ShowBreadCrumbs: true
   ShowCodeCopyButtons: true
-  ShowWordCount: true
+  ShowWordCount: false
   ShowRssButtonInSectionTermList: false
   UseHugoToc: true
   disableSpecial1stPost: false
@@ -59,14 +59,25 @@ params:
 
   # home-info mode
   homeInfoParams:
-    Title: "Hello there \U0001F44B"
-    Content: Random stuff I'm interested in and feel it's worth writing about.
+    Title: "Hey, I’m **Vitalij** 👋"
+    Content: >-
+      I’m a DevOps engineer at [Trezor](https://github.com/trezor) in Prague.
+      I build infrastructure and automate releases. My idea of a weekend project
+      is convincing a handful of [Raspberry Pis](/posts/2022-10-04-pi-cluster/)
+      they’re a data center.
+    projects:
+      - name: Essential Invoice
+        url: https://github.com/vdovhanych/essential-invoice
+        description: A self-hosted invoicing app for Czech freelancers, with QR payments and automatic payment matching.
+      - name: Duel Trivia
+        url: https://github.com/vdovhanych/trivia-game
+        description: A browser game for two. Send a friend a link and race through ten rounds of trivia.
 
   socialIcons:
     - name: github
       url: "https://github.com/vdovhanych"
-    - name: twitter
-      url: "https://twitter.com/vdovhanych"
+    - name: x
+      url: "https://x.com/vdovhanych"
     - name: linkedin
       url: "https://linkedin.com/in/vitalij-dovhanyc"
     - name: email

@@ -1,0 +1,80 @@
+.intro, .projects {
+    --accent: #096b91;
+    margin-bottom: 2rem;
+}
+
+.dark .intro, .dark .projects {
+    --accent: #70cdf2;
+}
+
+.intro {
+    padding-top: clamp(1rem, 5vw, 3rem);
+}
+
+.intro h1 {
+    font-size: clamp(2rem, 7vw, 3rem);
+    letter-spacing: -0.035em;
+}
+
+.intro strong, .projects span, .intro a:hover, .intro a:focus-visible {
+    color: var(--accent);
+}
+
+.intro p {
+    max-width: 62ch;
+    margin: 1rem 0 0.5rem;
+    color: var(--content);
+}
+
+.intro p a {
+    text-decoration: underline var(--accent);
+    text-underline-offset: 0.2em;
+}
+
+.intro .social-icons {
+    margin-inline-start: -10px;
+}
+
+.projects h2, .writing-title {
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+    gap: 1rem;
+}
+
+.project-grid a {
+    padding: 1.25rem;
+    background: var(--entry);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.project-grid a:hover, .project-grid a:focus-visible {
+    border-color: var(--accent);
+}
+
+.project-grid h3 {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-grid p {
+    color: var(--content);
+    font-size: 0.95rem;
+}
+
+.writing-title ~ .post-entry h2 {
+    font-size: 1.2rem;
+}
+
+.writing-title ~ .post-entry .entry-content {
+    display: block;
+    color: var(--content);
+    font-size: 0.95rem;
+}
