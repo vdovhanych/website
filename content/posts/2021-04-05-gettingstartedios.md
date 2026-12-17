@@ -1,5 +1,6 @@
 ---
-title: Getting Started with iOS App
+title: Getting started with iOS development
+summary: Notes from Apple’s FoodTracker tutorial, plus a link to the current SwiftUI lessons.
 date: 2021-04-04 09:00:00
 tags:
     - ios
@@ -11,7 +12,7 @@ keywords:
     - apps
     - gettingstarted
 ---
-## Basic steps to start developing.
+These notes cover Apple’s original FoodTracker lessons. For a current introduction, start with [Apple’s SwiftUI tutorials](https://developer.apple.com/tutorials/SwiftUI).
 
 ### Jump Right In
 
@@ -25,13 +26,11 @@ As you make your way through the lessons and build the app, you’ll learn about
 
 In these lessons, it is assumed that you are familiar with the Swift programming language. You do not need to be a Swift master to complete the lessons, but you will get more out of the lessons if you can comfortably read and understand Swift code.
 
-If you are not yet comfortable with Swift, complete the Learn to Code exercises in the  [Swift Playgrounds app](https://itunes.apple.com/us/app/swift-playgrounds/id908519492?mt=8). Alternatively, you can work through  A Swift Tour  from  _The Swift Programming Language (Swift 3)_. Both give you a solid foundation in the Swift programming language.
+If you are not yet comfortable with Swift, complete the Learn to Code exercises in the  [Swift Playgrounds app](https://apps.apple.com/us/app/swift-playground/id908519492). Alternatively, you can work through  A Swift Tour  from  _The Swift Programming Language (Swift 3)_. Both give you a solid foundation in the Swift programming language.
 
 ### About the Lessons
 
 In these lessons, you’ll be building a simple meal-tracking app called FoodTracker. This app shows a list of meals, including a meal name, rating, and photo. A user can add, remove, or edit a meal. To add a new meal or edit an existing one, users navigate to a different screen where they can specify a name, rating, and photo for a particular meal.
-
-![image: ../Art/IN_sim_navbar_2x.png](https://developer.apple.com/library/archive/referencelibrary/GettingStarted/DevelopiOSAppsSwift/Art/IN_sim_navbar_2x.png)
 
 The lessons are each accompanied by an Xcode project file that shows an example of how your code and interface should look at the end of the lesson. After you go through a lesson, you can download the project and check your work against it.
 
@@ -39,7 +38,7 @@ If you need to refer to the concepts you’ve learned throughout the lessons, us
 
 ### Get the Tools
 
-To develop iOS apps using the latest technologies described in these lessons, you need a Mac computer (macOS 10.11.5 or later) running the latest version of Xcode. Xcode includes all the features you need to design, develop, and debug an app. Xcode also contains the iOS SDK, which extends Xcode to include the tools, compilers, and frameworks you need specifically for iOS development.
+To develop iOS apps using the latest technologies described in these lessons, you need a Mac that supports the [current version of Xcode](https://developer.apple.com/support/xcode/). Xcode includes all the features you need to design, develop, and debug an app. Xcode also contains the iOS SDK, which extends Xcode to include the tools, compilers, and frameworks you need specifically for iOS development.
 
 Download the latest version of Xcode on your Mac free from the App Store.
 

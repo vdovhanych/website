@@ -1,6 +1,8 @@
 ---
-title: "Raspberry Pi 4 Kubernetes cluster"
+title: A Kubernetes cluster on Raspberry Pi 4s
+summary: How I prepared each Pi for remote access and used Ansible to install K3s.
 date: 2022-04-10 09:00:00
+lastmod: 2026-12-17
 tags:
     - raspberrypi
     - k3s
@@ -13,26 +15,20 @@ keywords:
     - raspberrypi
 cover:
     image: "posts/images/pi-cluster/cover.jpeg" # image path/url
-    alt: "pi-cluster" # alt text
-    caption: "pi-cluster" # display caption under cover
+    alt: "My Raspberry Pi 4 cluster" # alt text
     relative: false # when using page bundles set this to true
     hidden: false # only hide on current single page
 ---
 
-# Installation
+## Prepare the Raspberry Pis
 
-## Prepare the image for Raspberry Pi
+I used [Raspberry Pi Imager](https://www.raspberrypi.com/software/) to write an SD card for each node. Give each Pi its own hostname and enable SSH before writing the card. That way you can reach each node by name without plugging in a keyboard or monitor.
 
-Download [Pi imager](https://www.raspberrypi.com/software/)
+![Selecting the operating system in Raspberry Pi Imager](/posts/images/pi-cluster/pi-imager-os.png)
+![Configuring the hostname and SSH in Raspberry Pi Imager](/posts/images/pi-cluster/pi-imager-settings.png)
 
-Setup each nodes SD card
+## Install K3s
 
-![pi-imager1](/posts/images/pi-cluster/pi-imager-os.png)
-![pi-imager2](/posts/images/pi-cluster/pi-imager-settings.png)
+Once the Pis were reachable over SSH, I used Techno Tim’s [k3s-ansible](https://github.com/timothystewart6/k3s-ansible) to set up the cluster.
 
-## k3s Install
-To install k3s on Raspberry pi-cluster i have used awesome opensource project
-![k3s-ansible-cover](https://camo.githubusercontent.com/1d58775f8b90fa83b237600ddc6112cad2e93e912d4b6b754e991a036631aa64/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f43626b455763555a377a4d2f302e6a7067)
-[k3s-ansible](https://github.com/techno-tim/k3s-ansible)
-
-Follow the instructions on how to install k3s in the projects readme.
+The [video walkthrough](https://www.youtube.com/watch?v=CbkEWcUZ7zM) shows how the pieces fit together. For the inventory format and commands, follow the README for the version of the playbook you’re using.
