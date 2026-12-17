@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Cloudflare on DOVH</title>
+    <link>https://dovh.io/tags/cloudflare/</link>
+    <description>Recent content in Cloudflare on DOVH</description>
+    <image>
+      <title>DOVH</title>
+      <url>https://dovh.io/img/logo.png</url>
+      <link>https://dovh.io/img/logo.png</link>
+    </image>
+    <generator>Hugo -- 0.172.3</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://dovh.io/tags/cloudflare/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Managing Cloudflare DNS with Terraform</title>
+      <link>https://dovh.io/posts/2023-24-04-terraform-dns-cloudflare/</link>
+      <pubDate>Mon, 24 Apr 2023 09:00:00 +0000</pubDate>
+      <guid>https://dovh.io/posts/2023-24-04-terraform-dns-cloudflare/</guid>
+      <description>How I manage two MX records for the same domain with Terraform and the Cloudflare v5 provider.</description>
+    </item>
+  </channel>
+</rss>

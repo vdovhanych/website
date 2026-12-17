@@ -9,37 +9,30 @@
       <url>https://dovh.io/img/logo.png</url>
       <link>https://dovh.io/img/logo.png</link>
     </image>
-    <generator>Hugo -- 0.144.2</generator>
+    <generator>Hugo -- 0.172.3</generator>
     <language>en</language>
     <lastBuildDate>Thu, 26 May 2022 09:00:00 +0000</lastBuildDate>
     <atom:link href="https://dovh.io/tags/github/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Docker image with buildx inside</title>
+      <title>Building multi-architecture images with Docker Buildx</title>
       <link>https://dovh.io/posts/2022-05-26-docker-with-buildx/</link>
       <pubDate>Thu, 26 May 2022 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2022-05-26-docker-with-buildx/</guid>
-      <description>&lt;h2 id=&#34;base-docker-image-with-buildx&#34;&gt;Base docker image with buildx&lt;/h2&gt;
-&lt;p&gt;Base docker image with docker and buildx installed in it. This image was created for use in GitLab CI for building multiarch images.&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/vdovhanych/docker-and-buildx&#34;&gt;GitHub Repo&lt;/a&gt;&lt;/p&gt;</description>
+      <description>The Docker image I put together to run Buildx in GitLab CI.</description>
     </item>
     <item>
-      <title>Automatic release drafting to Github Releases</title>
+      <title>Drafting GitHub releases</title>
       <link>https://dovh.io/posts/2021-05-20-github-actions-automatic-release/</link>
       <pubDate>Thu, 20 May 2021 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2021-05-20-github-actions-automatic-release/</guid>
-      <description>&lt;h2 id=&#34;generate-draft-release-on-github-with-github-actions&#34;&gt;Generate draft release on GitHub with GitHub Actions&lt;/h2&gt;
-&lt;p&gt;I was trying to find a way to do GitHub releases with GitHub Actions or GitLab CI. When I happen to find semantic-release project. One of the benefits of GitHub Actions is that the majority of its users open source their workflows by default. I was able to kick start my workflow for keeping up with releases thanks to code from benmvp, a GitHub user and keynote speaker. This was a huge help with setting up our CI to create drafted releases directly to GitHub Release page.&lt;/p&gt;</description>
+      <description>Two approaches to release automation using GitHub Actions and the GitHub CLI in GitLab CI.</description>
     </item>
     <item>
       <title>GitHub Actions</title>
       <link>https://dovh.io/posts/2021-05-20-github-actions-basics/</link>
       <pubDate>Thu, 20 May 2021 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2021-05-20-github-actions-basics/</guid>
-      <description>&lt;h2 id=&#34;github-actions-and-workflows&#34;&gt;GitHub Actions and Workflows&lt;/h2&gt;
-&lt;p&gt;Github Actions enables you to create custom software development lifecycle workflows directly in your Github repository. These workflows are made out of different tasks so-called actions that can be run automatically on certain events.&lt;/p&gt;
-&lt;p&gt;This enables you to include Continues Integration (CI) and continuous deployment (CD) capabilities and many other features directly in your repository.&lt;/p&gt;
-&lt;h3 id=&#34;why-care-about-github-actions&#34;&gt;Why care about Github Actions?&lt;/h3&gt;
-&lt;p&gt;Before we get into the technical detail let&amp;rsquo;s discussed why developers should care about Github Actions in the first place and which benefits they provide.&lt;/p&gt;</description>
+      <description>A quick introduction to workflows and the events that trigger them.</description>
     </item>
   </channel>
 </rss>

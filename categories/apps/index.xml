@@ -9,28 +9,23 @@
       <url>https://dovh.io/img/logo.png</url>
       <link>https://dovh.io/img/logo.png</link>
     </image>
-    <generator>Hugo -- 0.144.2</generator>
+    <generator>Hugo -- 0.172.3</generator>
     <language>en</language>
     <lastBuildDate>Sun, 04 Apr 2021 09:00:00 +0000</lastBuildDate>
     <atom:link href="https://dovh.io/categories/apps/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Getting Started with iOS App</title>
+      <title>Getting started with iOS development</title>
       <link>https://dovh.io/posts/2021-04-05-gettingstartedios/</link>
       <pubDate>Sun, 04 Apr 2021 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2021-04-05-gettingstartedios/</guid>
-      <description>&lt;h2 id=&#34;basic-steps-to-start-developing&#34;&gt;Basic steps to start developing.&lt;/h2&gt;
-&lt;h3 id=&#34;jump-right-in&#34;&gt;Jump Right In&lt;/h3&gt;
-&lt;p&gt;&lt;em&gt;Start Developing iOS Apps (Swift)&lt;/em&gt;  is the perfect starting point for learning to create apps that run on iPhone and iPad. View this set of incremental lessons as a guided introduction to building your first app—including the tools, major concepts, and best practices that will ease your path.&lt;/p&gt;
-&lt;p&gt;Each lesson contains a tutorial and the conceptual information you need to complete it. The lessons build on each other, walking you through a step-by-step process of creating a simple, real-world iOS app.&lt;/p&gt;</description>
+      <description>Notes from Apple’s FoodTracker tutorial, plus a link to the current SwiftUI lessons.</description>
     </item>
     <item>
-      <title>Randomizer3 iPhone App</title>
+      <title>Randomizer3 for iPhone</title>
       <link>https://dovh.io/posts/2021-01-12-randomizer3/</link>
       <pubDate>Tue, 12 Jan 2021 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2021-01-12-randomizer3/</guid>
-      <description>&lt;hr&gt;
-&lt;h2 id=&#34;simple-app-that-generates-random-dota-2-heroes-and-also-tasty-food&#34;&gt;Simple app that generates random Dota 2 heroes and also tasty food.&lt;/h2&gt;
-&lt;p&gt;&lt;a href=&#34;https://github.com/vdovhanych/Randomizer3&#34;&gt;Randomizer3 on Github&lt;/a&gt;&lt;/p&gt;</description>
+      <description>A little Swift app that picks a Dota 2 hero or decides what’s for dinner.</description>
     </item>
   </channel>
 </rss>
