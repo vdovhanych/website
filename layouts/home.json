@@ -1,0 +1,10 @@
+{{- $index := slice -}}
+{{- range site.RegularPages -}}
+    {{- if and (not .Params.searchHidden) (not (in (slice "archives" "search") .Layout)) -}}
+        {{- $index = $index | append (dict "title" .Title "summary" .Summary "content" .Plain "permalink" .Permalink) -}}
+    {{- end -}}
+{{- end -}}
+{{- range site.Params.homeInfoParams.projects -}}
+    {{- $index = $index | append (dict "title" .name "summary" .description "permalink" (printf "%s#projects" site.Home.Permalink)) -}}
+{{- end -}}
+{{- $index | jsonify -}}

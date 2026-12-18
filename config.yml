@@ -5,6 +5,17 @@ pagination:
 
 theme: PaperMod
 
+outputs:
+  home: [HTML, RSS, JSON]
+
+# Reuse the public owl logo when Hugo renders sharing cards.
+module:
+  mounts:
+    - source: assets
+      target: assets
+    - source: static/img
+      target: assets/img
+
 enableRobotsTXT: true
 buildDrafts: false
 buildFuture: false
@@ -96,31 +107,32 @@ params:
 
 
 menu:
+  footer:
+    - { name: Categories, url: /categories/, weight: 10 }
+    - { name: Tags, url: /tags/, weight: 20 }
+    - { name: RSS, url: /posts/index.xml, weight: 30 }
+    - { name: Help Ukraine, url: "https://u24.gov.ua/", weight: 40 }
   main:
     - identifier: home
       name: Home
       url: /
       weight: 10
-    - identifier: posts
-      name: Posts
-      url: /posts/
+    - identifier: projects
+      name: Projects
+      url: /#projects
       weight: 20
-    - identifier: categories
-      name: Categories
-      url: /categories/
+    - identifier: posts
+      name: Writing
+      url: /posts/
       weight: 30
-    - identifier: tags
-      name: Tags
-      url: /tags/
+    - identifier: search
+      name: Search
+      url: /search/
       weight: 40
     - identifier: about
       name: About
       url: /about/
       weight: 50
-    - identifier: help_ukraine
-      name: Help Ukraine
-      url: https://u24.gov.ua/
-      weight: 60
 
 markup:
   highlight:

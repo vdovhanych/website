@@ -1,0 +1,14 @@
+{{- /* Compose a 1200 × 630 card from the owl, with space for a wrapped post title. */ -}}
+{{- $owl := (resources.Get "img/logo.png").Resize "144x" -}}
+{{- $canvas := images.Padding 60 (sub 1128 $owl.Width) (sub 558 $owl.Height) 72 "#121d2b" -}}
+{{- $title := site.Params.author -}}
+{{- $byline := "DevOps engineer in Prague" -}}
+{{- if and .IsPage (eq .Section "posts") -}}
+  {{- $title = .Title | plainify | truncate 85 -}}
+  {{- $byline = site.Params.author -}}
+{{- end -}}
+{{- $size := cond (gt (len $title) 55) 54 72 -}}
+{{- $domain := images.Text (urls.Parse site.BaseURL).Host (dict "x" 1128 "y" 93 "alignx" "right" "size" 38 "color" "#70cdf2") -}}
+{{- $heading := images.Text $title (dict "x" 72 "y" 325 "aligny" "center" "size" $size "linespacing" 10) -}}
+{{- $credit := images.Text $byline (dict "x" 72 "y" 510 "size" 38 "color" "#70cdf2") -}}
+{{- return ($owl.Filter $canvas $domain $heading $credit (images.Padding 0 0 12 0 "#70cdf2")) -}}
