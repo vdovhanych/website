@@ -14,19 +14,19 @@
     <loc>https://dovh.io/tags/dns/</loc>
     <lastmod>2026-12-17T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://dovh.io/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://dovh.io/posts/2023-24-04-terraform-dns-cloudflare/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://dovh.io/posts/</loc>
     <lastmod>2026-12-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://dovh.io/tags/</loc>
     <lastmod>2026-12-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://dovh.io/tags/terraform/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://dovh.io/</loc>
+    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://dovh.io/posts/</loc>
     <lastmod>2026-12-17T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://dovh.io/posts/2022-05-26-docker-with-buildx/</loc>
@@ -82,5 +82,7 @@
   </url><url>
     <loc>https://dovh.io/about/</loc>
     <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://dovh.io/search/</loc>
   </url>
 </urlset>
