@@ -73,9 +73,9 @@ params:
     Title: "Hey, I’m **Vitalij** 👋"
     Content: >-
       I’m a DevOps engineer at [Trezor](https://github.com/trezor) in Prague.
-      I build infrastructure and automate releases. My idea of a weekend project
-      is convincing a handful of [Raspberry Pis](/posts/2022-10-04-pi-cluster/)
-      they’re a data center.
+      I build infrastructure and automate releases. At home, I’ve connected
+      three Intel NUCs with three Thunderbolt cables. That’s [my Proxmox homelab](/posts/2026-12-19-proxmox-homelab/),
+      where I run Ceph and a Talos Kubernetes cluster.
     projects:
       - name: Essential Invoice
         url: https://github.com/vdovhanych/essential-invoice

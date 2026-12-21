@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 418" width="720" height="418" font-family="system-ui, sans-serif" text-anchor="middle">
+  <title>My three-node Proxmox homelab</title>
+  <desc>Each pair of Intel NUCs has a direct Thunderbolt connection. Each Proxmox host normally runs a Talos VM and contributes one Ceph storage daemon.</desc>
+  <defs>
+    <g id="host">
+      <rect x="-119" width="238" height="125" rx="14" fill="#1e3045" stroke="#435970"/>
+      <rect x="-97" y="16" width="194" height="33" rx="6" fill="#101a27" stroke="#587087"/>
+      <path d="M-78 32h17m8 0h17" stroke="#90a5ba" stroke-width="6"/>
+      <circle cx="77" cy="32" r="5" fill="#85e8bd"/>
+      <text y="108" font-size="17" fill="#bbcfdf">Talos VM · Ceph OSD</text>
+    </g>
+    <circle id="port" r="5" fill="#121d2b" stroke="#70cdf2" stroke-width="3"/>
+  </defs>
+
+  <rect width="720" height="418" rx="16" fill="#121d2b"/>
+  <g stroke="#70cdf2" fill="none" stroke-width="4">
+    <path d="M241 88H181Q151 88 151 118V269"/>
+    <path d="M479 88H539Q569 88 569 118V269"/>
+    <path d="M270 333H450"/>
+  </g>
+  <text x="360" y="225" fill="#70cdf2" font-size="22" font-weight="600">Thunderbolt mesh</text>
+
+  <g fill="#f3f8ff" font-size="21" font-weight="600">
+    <use xlink:href="#host" x="360" y="24"/>
+    <text x="360" y="104">Proxmox 1</text>
+    <use xlink:href="#host" x="151" y="269"/>
+    <text x="151" y="349">Proxmox 2</text>
+    <use xlink:href="#host" x="569" y="269"/>
+    <text x="569" y="349">Proxmox 3</text>
+  </g>
+  <use xlink:href="#port" x="241" y="88"/>
+  <use xlink:href="#port" x="479" y="88"/>
+  <use xlink:href="#port" x="151" y="269"/>
+  <use xlink:href="#port" x="569" y="269"/>
+  <use xlink:href="#port" x="270" y="333"/>
+  <use xlink:href="#port" x="450" y="333"/>
+</svg>
