@@ -1,8 +1,9 @@
 ---
-title: A Kubernetes cluster on Raspberry Pi 4s
-summary: How I prepared each Pi for remote access and used Ansible to install K3s.
+title: My retired Raspberry Pi 4 Kubernetes cluster
+summary: Notes from my old K3s setup. I’ve since moved my homelab to Proxmox, Ceph and Talos.
+hiddenInHomeList: "true"
 date: 2022-04-10 09:00:00
-lastmod: 2026-12-17
+lastmod: 2026-12-19
 tags:
     - raspberrypi
     - k3s
@@ -19,6 +20,8 @@ cover:
     relative: false # when using page bundles set this to true
     hidden: false # only hide on current single page
 ---
+
+**Update, December 2026.** I’ve retired this cluster. Here’s [what I run now on Proxmox, Ceph and Talos]({{< relref "/posts/2026-12-19-proxmox-homelab" >}}).
 
 ## Prepare the Raspberry Pis
 
