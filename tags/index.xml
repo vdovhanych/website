@@ -11,8 +11,43 @@
     </image>
     <generator>Hugo -- 0.172.3</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://dovh.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Ceph</title>
+      <link>https://dovh.io/tags/ceph/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/tags/ceph/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Homelab</title>
+      <link>https://dovh.io/tags/homelab/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/tags/homelab/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kubernetes</title>
+      <link>https://dovh.io/tags/kubernetes/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/tags/kubernetes/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Proxmox</title>
+      <link>https://dovh.io/tags/proxmox/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/tags/proxmox/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Talos</title>
+      <link>https://dovh.io/tags/talos/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/tags/talos/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Cloudflare</title>
       <link>https://dovh.io/tags/cloudflare/</link>
@@ -53,13 +88,6 @@
       <link>https://dovh.io/tags/k3s/</link>
       <pubDate>Sun, 10 Apr 2022 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/tags/k3s/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Kubernetes</title>
-      <link>https://dovh.io/tags/kubernetes/</link>
-      <pubDate>Sun, 10 Apr 2022 09:00:00 +0000</pubDate>
-      <guid>https://dovh.io/tags/kubernetes/</guid>
       <description></description>
     </item>
     <item>

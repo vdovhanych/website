@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Proxmox on DOVH</title>
+    <link>https://dovh.io/tags/proxmox/</link>
+    <description>Recent content in Proxmox on DOVH</description>
+    <image>
+      <title>DOVH</title>
+      <url>https://dovh.io/img/logo.png</url>
+      <link>https://dovh.io/img/logo.png</link>
+    </image>
+    <generator>Hugo -- 0.172.3</generator>
+    <language>en</language>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
+    <atom:link href="https://dovh.io/tags/proxmox/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>My three-node Proxmox homelab with Ceph and Talos</title>
+      <link>https://dovh.io/posts/2026-12-19-proxmox-homelab/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/posts/2026-12-19-proxmox-homelab/</guid>
+      <description>Three Intel NUCs, three Thunderbolt cables, and a Kubernetes database that a backup of all three VMs would miss.</description>
+    </item>
+  </channel>
+</rss>

@@ -11,14 +11,21 @@
     </image>
     <generator>Hugo -- 0.172.3</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:00:00 +0100</lastBuildDate>
     <atom:link href="https://dovh.io/tags/kubernetes/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>A Kubernetes cluster on Raspberry Pi 4s</title>
+      <title>My three-node Proxmox homelab with Ceph and Talos</title>
+      <link>https://dovh.io/posts/2026-12-19-proxmox-homelab/</link>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0100</pubDate>
+      <guid>https://dovh.io/posts/2026-12-19-proxmox-homelab/</guid>
+      <description>Three Intel NUCs, three Thunderbolt cables, and a Kubernetes database that a backup of all three VMs would miss.</description>
+    </item>
+    <item>
+      <title>My retired Raspberry Pi 4 Kubernetes cluster</title>
       <link>https://dovh.io/posts/2022-10-04-pi-cluster/</link>
       <pubDate>Sun, 10 Apr 2022 09:00:00 +0000</pubDate>
       <guid>https://dovh.io/posts/2022-10-04-pi-cluster/</guid>
-      <description>How I prepared each Pi for remote access and used Ansible to install K3s.</description>
+      <description>Notes from my old K3s setup. I’ve since moved my homelab to Proxmox, Ceph and Talos.</description>
     </item>
   </channel>
 </rss>
